@@ -1,0 +1,5 @@
+7f5861288920bb221372897c6487a631  data/normal_R1.fastq.gz
+e726874df8282137dd8270a8b165dad6  data/normal_R2.fastq.gz
+4d6d044226b31e80aa0ff1aa1848b46b  data/tumor_R1.fastq.gz
+c9c68933b436e11e1fe93033cf7ebb9f  data/tumor_R2.fastq.gz
+a4951fbb933ca03d42abb588f1a658e3  ref/hg19.chr5_12_17.fa.gz

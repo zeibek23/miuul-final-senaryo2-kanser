@@ -1,0 +1,26 @@
+##fileformat=VCFv4.2
+##source=VarScan2
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Total depth of quality bases">
+##INFO=<ID=SOMATIC,Number=0,Type=Flag,Description="Indicates if record is a somatic mutation">
+##INFO=<ID=SS,Number=1,Type=Integer,Description="Somatic status of variant (0=Reference,1=Germline,2=Somatic,3=LOH, or 5=Unknown)">
+##INFO=<ID=SSC,Number=1,Type=String,Description="Somatic score in Phred scale (0-255) derived from somatic p-value">
+##INFO=<ID=GPV,Number=1,Type=Float,Description="Fisher's Exact Test P-value of tumor+normal versus no variant for Germline calls">
+##INFO=<ID=SPV,Number=1,Type=Float,Description="Fisher's Exact Test P-value of tumor versus normal for Somatic/LOH calls">
+##FILTER=<ID=str10,Description="Less than 10% or more than 90% of variant supporting reads on one strand">
+##FILTER=<ID=indelError,Description="Likely artifact due to indel reads at this position">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=GQ,Number=1,Type=Integer,Description="Genotype Quality">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read Depth">
+##FORMAT=<ID=RD,Number=1,Type=Integer,Description="Depth of reference-supporting bases (reads1)">
+##FORMAT=<ID=AD,Number=1,Type=Integer,Description="Depth of variant-supporting bases (reads2)">
+##FORMAT=<ID=FREQ,Number=1,Type=String,Description="Variant allele frequency">
+##FORMAT=<ID=DP4,Number=1,Type=String,Description="Strand read counts: ref/fwd, ref/rev, var/fwd, var/rev">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	NORMAL	TUMOR
+chr5	52899166	.	C	CTTT	.	PASS	DP=35;SOMATIC;SS=2;SSC=17;GPV=1E0;SPV=1.7028E-2	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:16:9:0:0%:9,0,0,0	0/1:.:19:6:6:50%:6,0,6,0
+chr12	7883235	.	TAA	T	.	PASS	DP=80;SOMATIC;SS=2;SSC=25;GPV=1E0;SPV=2.7159E-3	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:43:31:0:0%:31,0,0,0	0/1:.:37:24:8:25%:24,0,6,2
+chr12	117582872	.	C	CT	.	PASS	DP=52;SOMATIC;SS=2;SSC=14;GPV=1E0;SPV=3.4481E-2	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:28:21:1:4.55%:2,19,0,1	0/1:.:24:14:6:30%:6,8,3,3
+chr17	290834	.	CAA	C	.	PASS	DP=39;SOMATIC;SS=2;SSC=14;GPV=1E0;SPV=3.3054E-2	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:11:7:0:0%:7,0,0,0	0/1:.:28:9:8:47.06%:9,0,8,0
+chr17	1182881	.	G	GCACA	.	PASS	DP=49;SOMATIC;SS=2;SSC=17;GPV=1E0;SPV=1.7674E-2	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:28:16:0:0%:16,0,0,0	0/1:.:21:10:5:33.33%:9,1,5,0
+chr17	27581570	.	AT	A	.	PASS	DP=43;SOMATIC;SS=2;SSC=15;GPV=1E0;SPV=2.7339E-2	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:24:24:0:0%:1,23,0,0	0/1:.:19:14:4:22.22%:1,13,0,4
+chr17	73751042	.	C	CACAT	.	PASS	DP=182;SOMATIC;SS=2;SSC=44;GPV=1E0;SPV=3.8502E-5	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:84:56:25:30.86%:17,39,0,0	0/1:.:98:36:58:61.7%:13,23,25,33
+chr17	79408694	.	CAA	C	.	PASS	DP=25;SOMATIC;SS=2;SSC=13;GPV=1E0;SPV=4.3512E-2	GT:GQ:DP:RD:AD:FREQ:DP4	0/0:.:11:5:0:0%:5,0,0,0	0/1:.:14:3:5:62.5%:3,0,5,0

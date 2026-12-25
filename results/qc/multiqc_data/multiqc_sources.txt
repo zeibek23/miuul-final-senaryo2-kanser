@@ -1,0 +1,5 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	normal_R1	/Users/zeibek/Desktop/Miuul-Bioinformatics-Camp/FINAL-HOMEWORK/senaryo2-kanser/results/qc/normal_R1_fastqc.zip
+FastQC	all_sections	normal_R2	/Users/zeibek/Desktop/Miuul-Bioinformatics-Camp/FINAL-HOMEWORK/senaryo2-kanser/results/qc/normal_R2_fastqc.zip
+FastQC	all_sections	tumor_R1	/Users/zeibek/Desktop/Miuul-Bioinformatics-Camp/FINAL-HOMEWORK/senaryo2-kanser/results/qc/tumor_R1_fastqc.zip
+FastQC	all_sections	tumor_R2	/Users/zeibek/Desktop/Miuul-Bioinformatics-Camp/FINAL-HOMEWORK/senaryo2-kanser/results/qc/tumor_R2_fastqc.zip

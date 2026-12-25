@@ -1,0 +1,24 @@
+# The following table is formatted as tab separated values. 
+#GeneName	GeneId	TranscriptId	BioType	variants_impact_MODIFIER	variants_effect_3_prime_UTR_variant	variants_effect_downstream_gene_variant	variants_effect_intron_variant	variants_effect_upstream_gene_variant
+BAHCC1	BAHCC1	NM_001291324.2	protein_coding	1	0	0	1	0
+CLEC4C	CLEC4C	NM_001371390.1	protein_coding	1	0	0	1	0
+CLEC4C	CLEC4C	NM_001371391.1	protein_coding	1	0	0	1	0
+CLEC4C	CLEC4C	NM_130441.3	protein_coding	1	0	0	1	0
+CLEC4C	CLEC4C	NM_203503.2	protein_coding	1	0	0	1	0
+CRYBA1	CRYBA1	NM_005208.4	protein_coding	1	0	1	0	0
+FBXO21	FBXO21	NM_015002.3	protein_coding	1	1	0	0	0
+FBXO21	FBXO21	NM_033624.3	protein_coding	1	1	0	0	0
+GALK1	GALK1	NM_000154.2	protein_coding	1	0	1	0	0
+ITGB4	ITGB4	NM_000213.5	protein_coding	1	0	0	1	0
+ITGB4	ITGB4	NM_001005619.1	protein_coding	1	0	0	1	0
+ITGB4	ITGB4	NM_001005731.3	protein_coding	1	0	0	1	0
+ITGB4	ITGB4	NM_001321123.2	protein_coding	1	0	0	1	0
+NDUFS4	NDUFS4	NM_001318051.2	protein_coding	1	0	0	1	0
+NDUFS4	NDUFS4	NM_002495.4	protein_coding	1	0	0	1	0
+NDUFS4	NDUFS4	NR_134473.2		1	0	0	1	0
+NDUFS4	NDUFS4	NR_134474.2		1	0	0	1	0
+NDUFS4	NDUFS4	NR_134475.2		1	0	0	1	0
+NUFIP2	NUFIP2	NM_020772.3	protein_coding	1	0	1	0	0
+RFLNB	RFLNB	NM_182705.2	protein_coding	1	1	0	0	0
+TESC-AS1	TESC-AS1	NR_120464.1		1	0	1	0	0
+TRARG1	TRARG1	NM_172367.3	protein_coding	1	0	0	0	1

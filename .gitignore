@@ -1,0 +1,8 @@
+# Büyük dosyalar GitHub'a yüklenmez (tek dosya sınırı 100 MB)
+data/
+ref/
+*.bam
+*.bai
+*.sam
+*.mpileup
+.DS_Store

@@ -1,0 +1,5 @@
+Sample	Unique Reads	Duplicate Reads
+normal_R1	7807954.0	2794812.0
+normal_R2	7918554.0	2684212.0
+tumor_R1	9295213.0	6998235.0
+tumor_R2	9471901.0	6821547.0
